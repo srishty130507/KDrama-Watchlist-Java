@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #161320 0%, #241b35 100%);
+    color: #f8f5ff;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+header h1 {
+    font-size: 2rem;
+    color: #ffb3d9;
+    margin-bottom: 6px;
+}
+
+header p {
+    color: #b8adc8;
+    font-size: 0.95rem;
+}
+
+.form-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 179, 217, 0.25);
+    border-radius: 16px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.2fr auto;
+    gap: 12px;
+    margin-bottom: 28px;
+    backdrop-filter: blur(10px);
+}
+
+input, select {
+    background: #1c162b;
+    border: 1px solid #3f3356;
+    color: #fff;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #ff85c0;
+}
+
+button[type="submit"] {
+    background: linear-gradient(135deg, #ff7eb3, #ff758c);
+    color: #fff;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+.watchlist-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.drama-item {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: border-color 0.2s ease;
+}
+
+.drama-item:hover {
+    border-color: rgba(255, 179, 217, 0.4);
+}
+
+.drama-info h3 {
+    font-size: 1.15rem;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.drama-meta {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.rating {
+    color: #ffd166;
+    font-weight: 600;
+}
+
+.badge {
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    background: rgba(255, 133, 192, 0.2);
+    color: #ffb3d9;
+}
+
+.delete-btn {
+    background: rgba(255, 92, 92, 0.15);
+    color: #ff8585;
+    border: 1px solid rgba(255, 92, 92, 0.3);
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.delete-btn:hover {
+    background: #ff5c5c;
+    color: #fff;
+}
+
+@media (max-width: 640px) {
+    .form-card {
+        grid-template-columns: 1fr;
+    }
+}

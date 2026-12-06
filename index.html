@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shishuuu's K-Drama Watchlist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Shishuuu's K-Drama Watchlist</h1>
+            <p>Sorted A–Z automatically • Saved permanently</p>
+        </header>
+
+        <form id="drama-form" class="card form-card">
+            <input type="text" id="title" placeholder="Drama Name (e.g., Hidden Love)" required>
+            <input type="number" id="rating" placeholder="Rating (0–10)" step="0.1" min="0" max="10" required>
+            <select id="status">
+                <option value="Completed">Completed</option>
+                <option value="Watching">Watching</option>
+                <option value="Plan to Watch">Plan to Watch</option>
+            </select>
+            <button type="submit">Save Drama ✨</button>
+        </form>
+
+        <div id="watchlist" class="watchlist-grid"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
